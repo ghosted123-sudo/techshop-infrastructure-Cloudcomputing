@@ -1,0 +1,46 @@
+version: "3.8"
+
+services:
+
+  frontend:
+    build: ./docker/frontend
+    ports:
+      - "80:80"
+
+  api-gateway:
+    build: ./docker/api-gateway
+    ports:
+      - "3000:3000"
+
+  user-service:
+    build: ./docker/user-service
+    ports:
+      - "8001:8001"
+
+  product-service:
+    build: ./docker/product-service
+    ports:
+      - "8002:8002"
+
+  order-service:
+    build: ./docker/order-service
+    ports:
+      - "8003:8003"
+
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: techshop
+      POSTGRES_PASSWORD: techshop
+      POSTGRES_DB: techshop
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15672:15672"

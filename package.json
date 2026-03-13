@@ -1,0 +1,23 @@
+{
+  "name": "techshop-infrastructure-cloudcomputing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ghosted123-sudo/techshop-infrastructure-Cloudcomputing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ghosted123-sudo/techshop-infrastructure-Cloudcomputing/issues"
+  },
+  "homepage": "https://github.com/ghosted123-sudo/techshop-infrastructure-Cloudcomputing#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
